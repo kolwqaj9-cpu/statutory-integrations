@@ -1,0 +1,15 @@
+{
+ "type": "bundle",
+ "id": "bundle--omni165",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--lien-flag",
+   "name": "Statutory lien flag",
+   "pattern": "[x-custom:water_debt_only = 'Y']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-31T00:00:00Z"
+  }
+ ]
+}

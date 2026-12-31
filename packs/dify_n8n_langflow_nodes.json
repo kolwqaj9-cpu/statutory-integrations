@@ -1,0 +1,17 @@
+{
+ "schema": "omni165.integration.v1",
+ "nodes": [
+  {
+   "name": "Statutory Blind Screen",
+   "method": "GET",
+   "url": "https://determinationdata.com/api/v1/oem/blind-screen?q={{company}}&src={{platform}}",
+   "outputs": [
+    "hit"
+   ]
+  },
+  {
+   "name": "Doorbell",
+   "url": "https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=canary&src={platform}"
+  }
+ ]
+}
